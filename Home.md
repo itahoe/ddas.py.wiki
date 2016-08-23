@@ -1,1 +1,1 @@
-Welcome to the ddas.py wiki!
+The ddas.py is a set of utilities for DDAS system.

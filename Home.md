@@ -1,1 +1,1 @@
-The ddas.py is a set of utilities for DDAS system.
+This project consist of a set of utilities for DDAS system.

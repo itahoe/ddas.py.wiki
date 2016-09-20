@@ -7,9 +7,9 @@ The [DATA] block's have 512 bytes length each.
 
 
 [HEADER] block structure.
-* offset    length    value
-* 0x0000    4         "DDAS" mark
-* 0x0004    4         format version, coded as BCD
-* 0x0008    ...       reserved
+1. offset    length    value
+2. 0x0000    4         "DDAS" mark
+3. 0x0004    4         format version, coded as BCD
+4. 0x0008    ...       reserved
 
 [DATA] block structure.

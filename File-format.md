@@ -1,4 +1,4 @@
-File .ddas is a binary data format. It consist of header and followed data blocks:
+File _.ddas_ is a binary data file. It consist of header and by followed data blocks:
 
 #### [HEADER] [DATA0] [DATA1] [DATA2] ... [DATAn]
 
